@@ -1,0 +1,106 @@
+Apple___Apple_scab
+Apple___Black_rot
+Apple___Cedar_apple_rust
+Apple___healthy
+BRINJAL_Healthy_Leaves
+BRINJAL_Little_Leaf
+BRINJAL_Phomopsis_Blight
+CAULIFLOWER_Black Rot
+CAULIFLOWER_Healthy
+CAULIFLOWER_Insect Hole
+Cabbage - Black_rot
+Cabbage - Healthy
+Cabbage_Altenaria_spot
+Cashew leaf miner
+Cashew red rust
+Cassava brown spot
+Cassava mosaic
+Cherry_(including_sour)___Powdery_mildew
+Cherry_(including_sour)___healthy
+Chili Healthy Leaf
+Chilli Nutrition Deficiency
+Chilli White spot
+Citrus Black spot
+Citrus Healthy
+Citrus canker
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot
+Corn_(maize)___Common_rust_
+Corn_(maize)___Northern_Leaf_Blight
+Corn_(maize)___healthy
+Cotton Bacterial Blight
+Cotton Curl Virus
+Cotton Healthy Leaf
+Grape___Black_rot
+Grape___Esca_(Black_Measles)
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+Grape___healthy
+Groundnut healthy leaf
+Groundnut late leaf spot
+Groundnut nutrition deficiency
+Orange___Haunglongbing_(Citrus_greening)
+Papaya BacterialSpot
+Papaya Healthy
+Papaya RingSpot
+Peach___Bacterial_spot
+Peach___healthy
+Pepper__bell___Bacterial_spot
+Pepper__bell___healthy
+Pineapple__leaf_blight
+Pineapple_fusarium
+Pineapple_healthy
+Pineapple_mealybug_wilt
+Potato___Early_blight
+Potato___Late_blight
+Potato___healthy
+Raspberry___healthy
+Rice___Brown_Spot
+Rice___Healthy
+Rice___Leaf_Blast
+Soyabean Caterpillar
+Soyabean Diabrotica speciosa
+Soybean___healthy
+Squash___Powdery_mildew
+Strawberry___Leaf_scorch
+Strawberry___healthy
+Sugarcane Brown Spot
+Sugarcane Grassy shoot
+Sugarcane Healthy Leaves
+Tomato_Bacterial_spot
+Tomato_Early_blight
+Tomato_Late_blight
+Tomato_Leaf_Mold
+Tomato_Septoria_leaf_spot
+Tomato_Spider_mites_Two_spotted_spider_mite
+Tomato__Target_Spot
+Tomato__Tomato_YellowLeaf__Curl_Virus
+Tomato__Tomato_mosaic_virus
+Tomato_healthy
+Wheat___Brown_Rust
+Wheat___Healthy
+Wheat___Yellow_Rust
+avocado_Healthy
+avocado_anthroconus
+banana_Healthy
+banana_cordana
+banana_pestalotiopsis
+banana_sigatoka
+coconut_Healthy
+coconut_Leaf_Spot
+coconut_Pest_Damage
+coconut_Yellowing
+corn Maize streak virus
+healthy_cashew
+healthy_cassava
+mango Cutting Weevil
+mango Die Back
+mango Gall Midge
+mango Powdery Mildew
+mango Sooty Mould
+mango_Anthracnose
+mango_Bacterial Canker
+mango_Healthy
+pumpkin Bacterial Leaf Spot
+pumpkin Downy Mildew
+pumpkin Healthy Leaf
+pumpkin Mosaic Virus
+pumpkin Powdery Mildew
